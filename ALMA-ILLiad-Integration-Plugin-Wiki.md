@@ -1,5 +1,3 @@
-Welcome to the alma-ncip wiki!
-
 
 # INFO: on NCIP2 ALMA(ex libris)
 
